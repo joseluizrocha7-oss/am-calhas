@@ -381,11 +381,11 @@ img {
 }
 
 .hero h1 span {
-  color: var(--primary);
-  /* Optional: gradient text */
-  background: linear-gradient(90deg, #66a3ff, #0033a0);
+  color: #4da6ff;
+  background: linear-gradient(90deg, #4facfe, #00f2fe);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
+  display: inline-block;
 }
 
 .hero p {
