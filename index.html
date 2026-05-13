@@ -17,6 +17,11 @@
     <meta property="og:image:height" content="630">
     <meta property="og:site_name" content="A.M. Calhas">
 
+    <!-- Optimization -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preload" as="image" href="assets/img/telhado_metalico_1778696714840.png">
+
     <!-- CSS -->
     <link rel="stylesheet" href="assets/css/style.css">
 
@@ -59,7 +64,7 @@
     <header class="header">
         <div class="container nav-container">
             <a href="#" class="logo">
-                <img src="assets/img/logo-pequeno.jpg" alt="A.M. Calhas Logo">
+                <img src="assets/img/logo-pequeno.jpg" alt="A.M. Calhas Logo" fetchpriority="high" decoding="async">
                 <span class="logo-text">A.M. Calhas</span>
             </a>
 
@@ -128,7 +133,7 @@
                 <!-- Service 1 -->
                 <div class="service-card animate-up">
                     <img src="assets/img/calhas_instalacao_1778696663882.png" alt="Instalação de Calhas"
-                        class="service-img">
+                        class="service-img" loading="lazy" decoding="async">
                     <div class="service-content">
                         <div class="service-icon"><i class="bi bi-house-check"></i></div>
                         <h3>Calhas Sob Medida</h3>
@@ -142,7 +147,7 @@
                 <!-- Service 2 -->
                 <div class="service-card animate-up" style="transition-delay: 0.1s;">
                     <img src="assets/img/rufos_pingadeiras_1778696676039.png" alt="Rufos e Pingadeiras"
-                        class="service-img">
+                        class="service-img" loading="lazy" decoding="async">
                     <div class="service-content">
                         <div class="service-icon"><i class="bi bi-shield-check"></i></div>
                         <h3>Rufos e Pingadeiras</h3>
@@ -155,7 +160,7 @@
 
                 <!-- Service 3 -->
                 <div class="service-card animate-up" style="transition-delay: 0.2s;">
-                    <img src="assets/img/coifa_inox_1778696694230.png" alt="Coifas e Exaustores" class="service-img">
+                    <img src="assets/img/coifa_inox_1778696694230.png" alt="Coifas e Exaustores" class="service-img" loading="lazy" decoding="async">
                     <div class="service-content">
                         <div class="service-icon"><i class="bi bi-fan"></i></div>
                         <h3>Coifas e Exaustores</h3>
@@ -174,7 +179,7 @@
         <div class="container">
             <div class="benefits-wrapper">
                 <div class="benefits-img-wrapper animate-up">
-                    <img src="assets/img/telhado_metalico_1778696714840.png" alt="Telhados Metálicos A.M. Calhas">
+                    <img src="assets/img/telhado_metalico_1778696714840.png" alt="Telhados Metálicos A.M. Calhas" loading="lazy" decoding="async">
                 </div>
 
                 <div class="benefits-content animate-up">
@@ -602,7 +607,7 @@
     </a>
 
     <!-- Scripts -->
-    <script src="assets/js/script.js"></script>
+    <script src="assets/js/script.js" defer></script>
 </body>
 
 </html>
